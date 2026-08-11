@@ -1,8 +1,8 @@
 def saludar(nombre):
   return f"Hola,(nombre)!  Bienvenido al repositorio"
-def sumar(a+b):
+def sumar(a,b):
   return a+b
 
-if_name_=="_main_"
-print(saludar("Usuario"))
-print("Resultadi de la suna:", suma(5,10))
+if __name__ == "__main__":
+    print(saludar("Usuario"))
+    print("Resultado de la suma:", sumar(5, 10))
